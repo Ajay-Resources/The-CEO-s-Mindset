@@ -1,0 +1,21 @@
+{
+  "name": "The CEO s Mindset",
+  "repository": "Ajay-Resources",
+  "organization": "Ajay-Resources",
+  "category": "leadership",
+  "type": "knowledge-notebook",
+  "description": "Leadership principles, CEO decisions, and executive insights",
+  "tags": [
+    "notebook",
+    "knowledge",
+    "insights",
+    "leadership",
+    "ajay-resources"
+  ],
+  "version": "1.0.0",
+  "created": "2026-04-08",
+  "updated": "2026-04-08",
+  "license": "MIT",
+  "author": "Ajay Prajapat",
+  "status": "active"
+}
